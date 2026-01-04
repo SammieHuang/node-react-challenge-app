@@ -6,6 +6,7 @@ export const up = (knex: Knex): Promise<void> =>
     table.increments();
     table.timestamps();
     table.string('imageUrl').notNullable();
+    table.string('name').notNullable();
     table.integer('attack').notNullable();
     table.integer('defense').notNullable();
     table.integer('hp').notNullable();

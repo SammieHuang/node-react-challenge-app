@@ -1,9 +1,11 @@
 import { configureStore, ThunkAction, Action } from '@reduxjs/toolkit';
 import { monstersReducer } from '../reducers/monsters/monsters.reducer';
+import { battleReducer } from '../reducers/battles/battle.reducer';
 
 export const store = configureStore({
   reducer: {
     monsters: monstersReducer,
+    battle: battleReducer,
   },
 });
 

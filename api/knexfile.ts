@@ -1,6 +1,8 @@
-import { config } from './src/config';
 import * as path from 'path';
 import objection from 'objection';
+import * as dotenv from 'dotenv';
+
+dotenv.config();
 
 const defaultKnexConfig = {
   client: 'sqlite3',
@@ -18,10 +20,10 @@ const defaultKnexConfig = {
 export default {
   development: {
     ...defaultKnexConfig,
-    connection: { filename: config.dbFilename },
+    connection: { filename: process.env.DB_FILENAME || 'db.sqlite3' },
   },
   test: {
     ...defaultKnexConfig,
-    connection: { filename: config.dbTestFilename },
+    connection: { filename: process.env.DB_TEST_FILENAME || 'db.test.sqlite3' },
   },
 };

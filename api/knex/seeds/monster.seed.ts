@@ -3,7 +3,7 @@ import { Monster } from '../../src/models';
 
 const now = new Date();
 
-const monsters = [
+export const monsters = [
   {
     id: 1,
     name: 'Dead Unicorn',
