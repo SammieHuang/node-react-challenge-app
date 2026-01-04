@@ -1,3 +1,4 @@
-export * from './base';
-export * from './battle.model';
-export * from './monster.model';
+export { default as base } from './base';
+export {Battle} from './battle.model';
+export { Monster } from './monster.model';
+

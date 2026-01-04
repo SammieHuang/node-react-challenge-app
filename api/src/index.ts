@@ -1,3 +1,8 @@
+import { Model } from 'objection';
+import knex from './db/knex';
+
+Model.knex(knex);
+
 import app from './app';
 import { config } from './config';
 
